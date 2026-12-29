@@ -10,9 +10,8 @@ window.EXAM_CONFIG = {
   CHANNEL_SUBSCRIBE_URL: "https://www.youtube.com/@roshanbarik?sub_confirmation=1",
 
   // Google Sheets Collector (Google Apps Script Web App URL)
-  // Follow google-apps-script/Code.gs and README.md to get your live URL,
-  // then paste it inside the quotes below (must end with /exec).
-  SHEETS_WEB_APP_URL: "",
+  // One URL works across all English & Odia chapter sites (each chapter gets its own tab).
+  SHEETS_WEB_APP_URL: "https://script.google.com/macros/s/AKfycbwbjcExYuVyIr9yl_ZJZrD_3BnXqtn8t85maAZmDrgLmJfSQkcjw26YTvKH78C01GAW/exec",
 
   // Subject & Chapter Metadata
   BOARD_LABEL: "Class 10 · BSE Odisha (AHSC)",
